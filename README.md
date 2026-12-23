@@ -95,11 +95,3 @@ On Windows PowerShell, activate with `.\.venv\Scripts\Activate.ps1`. The first r
 | Weight decay | 0.0005 | 0.005 encoder, zero elsewhere |
 | Epoch limit | 500 for width 64, 300 for width 128 | 500 |
 | Early-stopping patience | 30 | 200 |
-
-## Research scope and next experiments
-
-The current evidence covers one citation graph and one public split. The 0.8 percentage-point difference between diffusion models combines two changes. Three experiments could clarify what drives the difference.
-
-1. Compare plain NCPP, clustering only, shortcuts only and both together with matched checkpoints, identical training budgets and paired seeds. Report mean accuracy and standard deviation.
-2. Compare similarity-selected shortcuts with random shortcuts at the same edge budget. Measure clustering and shortest-path lengths on the same connected component before and after augmentation.
-3. Repeat on CiteSeer and PubMed. Track accuracy on a shared low-coherence cohort alongside overall accuracy to test whether gains reach the harder papers.
