@@ -1,4 +1,4 @@
-# PINN-Small_World
+# Physics + Small World Inspired Neural Network
 
 **How much information should a paper borrow from its neighbors when their topics differ?** Three PyTorch notebooks explore this question on the Cora citation graph. They start with a two-layer graph convolutional network (GCN), learn how far each node should propagate information, then add shortcuts between papers with similar representations.
 
